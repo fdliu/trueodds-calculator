@@ -1,5 +1,5 @@
 /* TrueOdds service worker — offline cache for the odds & EV calculator. */
-const CACHE = "trueodds-v6";
+const CACHE = "trueodds-v7";
 const ASSETS = [
   "./",
   "./calculator.html",

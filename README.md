@@ -82,7 +82,7 @@ Codes are issued with a purchase. If you bought Pro and lost your code, use the 
 
 ## Privacy
 
-Everything runs client-side. No account, no server, no analytics, no tracking. Saved number sets live in your own browser's `localStorage` and never leave the device.
+Everything runs client-side. No account, no server, no personal-data tracking. Visit counts are measured with GoatCounter, a lightweight, cookie-free analytics tool that records only aggregate page views and referrers. Saved number sets live in your own browser's `localStorage` and never leave the device.
 
 ## License
 
